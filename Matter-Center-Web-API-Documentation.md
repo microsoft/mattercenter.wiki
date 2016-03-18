@@ -18,10 +18,13 @@ The following screenshot shows how to configure Matter Center service applicatio
 # Security
 
 [[https://github.com/Microsoft/mattercenter/blob/master/WikiImages/Wiki_WebAP1I.JPG]]
-1. As shown in the above image, the new authentication is based on Azure Active Directory (AAD). When the user makes any request to the Matter Center service application from Matter Center UI, the user will be authenticated using AAD.
+
+As shown in the above image, the new authentication is based on Azure Active Directory (AAD).
+
+1. When the user makes any request to the Matter Center service application from Matter Center UI, the user will be authenticated using AAD.
 1. The AAD will send JWT authentication token (Bearer Token) to the UI and the UI will send that authentication token to the WEB API for each and every request.
 1. The Web API will use the JWT authentication token to make calls to SharePoint online.
-1. The Matter Center UI will be re-developed using AngularJS and adal.js and adal.angular.js libraries will be used for authenticating the users against AAD
+1. The Matter Center UI will be re-developed using AngularJS and adal.js and adal.angular.js libraries will be used for authenticating the users against AAD.
 
 # Web API
 The new Web API will expose well defined end points for each Matter Center functionality that can be called from the front end applications, provided the front end application provides proper authentication token which the SharePoint application accepts
