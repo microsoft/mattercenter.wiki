@@ -18,7 +18,7 @@ https://support.office.com/en-us/article/Manage-external-sharing-for-your-ShareP
 
 Matter Creation: External users can be assigned when creating a new matter. The system will decide whether the entered user is present in the system. If the user is not present in the system, the system will send the notification to that user with an invitation to join as a team member. 
 
-Matter landing page: After matter has been successfully created, matter owner, can assign that matter to external users with proper permissions in the matter landing page. Once the user accepts that invitation, he will get access to that matter. The access will be limited to the matter shared.
+Matter landing page: After matter has been successfully created, matter owner, can assign that matter to external users with proper permissions in the matter landing page. Once the user accepts that invitation, access will be granted to that matter. The access will be limited to the matter shared.
 
 
 
