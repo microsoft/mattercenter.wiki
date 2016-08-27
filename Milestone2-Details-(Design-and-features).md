@@ -1,5 +1,7 @@
-The **Matter Center for O365** project has been going through updates on the [mattercenter2](https://github.com/Microsoft/mattercenter/tree/mattercenter2) branch with new features and capabilities for the Milestone 2 release, which is now merged with the master branch. This update focuses on feature enhancements aligned to configuration management and overall refactoring. 
+The **Matter Center for O365** project has been going through updates on the [mattercenter2](https://github.com/Microsoft/mattercenter/tree/mattercenter2) branch with new features and capabilities for the Milestone 2 release, which is now merged with the master branch. This update focuses on feature enhancements aligned to configuration management and overall refactoring [Please see [Web APIs](https://github.com/Microsoft/mattercenter/wiki/Matter-Center-Web-API-Documentation) and  [Re-Architecture](https://github.com/Microsoft/mattercenter/wiki/Matter-Center-Web-API-Documentation)]. 
+
 Goals include the following, with additional details provided below:
+
 
 1. Enable configuration of UI labels for matter properties
 2. Enable configuration-based taxonomy 
