@@ -1,5 +1,7 @@
 The Matter Center web site will be redesigned to enable branding, simplify customization, support configuration, improve testability and loosely coupled with web services, SharePoint. The clear separation between UI and services will give greater flexibility for branding and UI customization.
 
+![High level architecture](https://github.com/Microsoft/mattercenter/blob/master/WikiImages/Wiki_MC2components.png)
+
 **Authentication**
 
 The new web site will use azure AD authentication and passes bearer token to Web Api. The Web Api will access SharePoint. This will eliminate web site direct dependency on SharePoint context. The web site can be accessed from office apps or directly from browser without any dependency on SharePoint context.
