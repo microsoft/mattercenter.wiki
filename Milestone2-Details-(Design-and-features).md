@@ -11,6 +11,9 @@ Goals include the following, with additional details provided below:
 
 We look forward to sharing this with the Community, and want to thank everyone for their contributions! 
 
+# High Level Architecture
+
+![MC2 Architecture (componenets)](https://github.com/Microsoft/mattercenter/blob/master/WikiImages/Wiki_MC2components.png)
 # Milestone 2 Feature Descriptions
 
 ## 1. Enable configuration of UI labels for matter properties
