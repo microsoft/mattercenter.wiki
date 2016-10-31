@@ -1,6 +1,6 @@
 The Matter Center web site redesigned to enable branding, simplify customization, support configuration, improve testability and loosely coupled with web services, SharePoint. The clear separation between UI and services will give greater flexibility for branding and UI customization.
 
-![High level architecture](https://github.com/Microsoft/mattercenter/blob/master/WikiImages/Wiki_MC2components.png)
+![High level architecture](https://github.com/Microsoft/mattercenter/blob/master/WikiImages/Wiki_MC2components.PNG)
 
 **Authentication**
 
