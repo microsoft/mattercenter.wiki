@@ -1,0 +1,1 @@
+1. Use http://sp2013searchtool.codeplex.com/ to view matter managed properties.
